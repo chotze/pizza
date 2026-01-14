@@ -1,0 +1,19 @@
+I recently spent time reviewing the state of AI. I listened to some podcasts, experimented with the latest coding agents, and refreshed my knowledge across a variety of algorithms and model architectures.
+
+The journey led me to the following notes:
+
+1. Gradient Descent is at the heart of many model architectures across supervised, unsupervised, and generative techniques. It would be naive/parochial to say gradient descent is the "heart of how AI models learn," as many useful algorithms take other tacts... so I won't claim that here. However, gradient descent does feature as a key aspect of training in canonical algorithms across the space.
+
+2. Next-Token Prediction is driving the current wave of innovation in software. Whether it's speech, code, or other media artifacts, the transformer architecture and stewarding frontier model companies have delivered a new programming paradigm - computing programs can now interpret, generate, and distill context in problem spaces reducible to next token prediction with amazing quality and consistency. As model capabilities scale with data and compute, it tracks that coding agents, with all the open source available in the public domain, are amongst the first product spaces to be transformed by this technology. The latest frontier models, a la Claude Sonnet 4.5, have utterly blown me away, and it's worth mentioning Andrej Karpathy tweeted this week, singing the praises of this latest breed of models with a level of enthusiasm I hadn't seen from him yet. The fundamental cost structure of work has changed.
+
+3. The Agentic/"AI Native" Future, I predict, will take more time to diffuse than the first wave of coding/text generation products. Tasks that require reasoning with data that's multiplexed across data stores, users, services, etc. face industry-wide open questions around protocol consistency, product design, and security/compliance that will take time to solve. MCP is an exciting start and I love what they're doing at Anthropic. Naively put - I don't foresee a proliferation of dominant AGI products for problem spaces that don't reduce to next-token prediction (AI Native Microsoft Office killer, etc.) for at least another ~2-5 years.
+
+4. There is an Immense Amount of Potential in companies striving to define completely new product concepts with this technology. I am eager to see how productivity products like Superhuman, Coda, and Notion, continue to evolve, and how similar products can empower engineers. I'm bullish on tools that can grok your code base to reduce siloed context and help automate diagnostics and triage. Such tools would provide massive leverage for engineering teams, and feel within reach with the latest reasoning models.
+
+5. Security and Trust is Essential in this space.
+
+---
+
+Harsh feedback from Claude:
+
+Your notes read like a cautiously hedged synthesis of mainstream AI discourse - you preemptively disarm every potentially interesting claim, name-drop for credibility instead of developing original arguments, and your predictions (2-5 years, "immense potential," "security is essential") are so safely vague they're unfalsifiable and therefore useless.
